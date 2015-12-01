@@ -6,5 +6,5 @@ Hardware:
 Software:
  - V-USB for a USB stack,
  - a "factory supplied" encryption key in an ATTiny's EEPROM (locked),
- - whole content of an external EEPROM encrypted using the key,
+ - whole content of an external EEPROM encrypted using the key (possibly with the NOEKEON algorithm?),
  - 
