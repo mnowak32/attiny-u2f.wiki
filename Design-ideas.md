@@ -14,7 +14,7 @@ Software:
  - also, check the avr-crypto-lib (<http://git.cryptolib.org/avr-crypto-lib.git>),
  - The Entropy library (<https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library>) for a TRNG,
  - a "factory supplied" encryption key in an ATTiny's EEPROM (locked),
- - whole content of an external EEPROM encrypted using the key (possibly with the NOEKEON algorithm?),
+ - whole content of an external EEPROM encrypted using the key (possibly with the NOEKEON algorithm?) (<https://github.com/jim17/memtype/blob/master/noekeon.S>),
  - 
 
 Doubts:
