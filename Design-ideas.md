@@ -32,6 +32,8 @@
      - handle the whole U2F/HID protocol,
      - doesn't need a TRNG,
      - derive public keys from private keys at the runtime,
+     - U2F key-handles will not be stored, instead they will map directly to a key index in an ex-EEPROM (TODO: find a suitable int <-> dword algorithm),
+     - application-ids must be remembered in the ex-EEPROM, alongside keys.
 
 ### See also:
  - <https://github.com/mplatt/virtual-u2f>
