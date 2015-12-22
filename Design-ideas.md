@@ -9,11 +9,12 @@
  - a LED (or two) and a button for the UI.
 
 ### Software:
- - V-USB (<https://www.obdev.at/products/vusb/index.html>) for an USB stack,
- - micro-ecc (<https://github.com/kmackay/micro-ecc>) or nano-ecc (<https://github.com/iSECPartners/nano-ecc>) for a key-pair generation and signing (secp256r1),
- - The Entropy library (<https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library>) for a TRNG,
+ - V-USB (<https://www.obdev.at/products/vusb/index.html>, GPLv2) for an USB stack,
+ - micro-ecc (<https://github.com/kmackay/micro-ecc>, BSD 2-clause) or nano-ecc (<https://github.com/iSECPartners/nano-ecc>, BSD 2-clause) for a key-pair generation and signing (secp256r1),
+ - The Entropy library (<https://sites.google.com/site/astudyofentropy/project-definition/timer-jitter-entropy-sources/entropy-library>, GPLv3) for a TRNG,
  - a "factory supplied" encryption key in an ATTiny's EEPROM (locked),
- - whole content of an external EEPROM encrypted using the key (possibly with the NOEKEON algorithm?) (<https://github.com/jim17/memtype/blob/master/noekeon.S>),
+ - whole content of an external EEPROM encrypted using the key (possibly with the NOEKEON algorithm?) (<https://github.com/jim17/memtype/blob/master/noekeon.S>, GPL),
+ - a free USB VID/PID obtained from pid.codes (<http://pid.codes/pids/>).
 
 
 ### Doubts:
